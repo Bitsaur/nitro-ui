@@ -1,0 +1,12 @@
+<ResourceDictionary
+  xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+  xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ResourceDictionary.MergedDictionaries>
+    <ResourceDictionary Source="/Onyx;component/Resources/Onyx.Colors.Light.xaml"/>
+    <ResourceDictionary Source="/Onyx;component/Resources/Onyx.Fonts.xaml"/>
+    <ResourceDictionary Source="/Onyx;component/Resources/Onyx.Styles.xaml"/>
+    <ResourceDictionary Source="Resources/Nitro.SyntaxColors.Light.xaml"/>
+    <ResourceDictionary Source="Resources/Nitro.Fonts.xaml"/>
+    <ResourceDictionary Source="Resources/Nitro.Styles.xaml"/>
+  </ResourceDictionary.MergedDictionaries>
+</ResourceDictionary>

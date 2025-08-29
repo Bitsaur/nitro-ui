@@ -1,0 +1,128 @@
+<ResourceDictionary
+  xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+  xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+  xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+  xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+  xmlns:noesis="clr-namespace:NoesisGUIExtensions"
+  xmlns:sys="clr-namespace:System;assembly=mscorlib"
+  xmlns:nitro="clr-namespace:Nitro"
+  mc:Ignorable="d">
+
+  <Color x:Key="Nitro.Syntax.Color.Normal">#9FB2BF</Color>
+  <Color x:Key="Nitro.Syntax.Color.Operator">#9FB2BF</Color>
+  <Color x:Key="Nitro.Syntax.Color.Macro">#56B6C2</Color>
+  <Color x:Key="Nitro.Syntax.Color.Number">#98C379</Color>
+  <Color x:Key="Nitro.Syntax.Color.String">#98C379</Color>
+  <Color x:Key="Nitro.Syntax.Color.Comment">#7F848E</Color>
+  <Color x:Key="Nitro.Syntax.Color.Keyword">#C678DD</Color>
+  <Color x:Key="Nitro.Syntax.Color.Identifier">#9FB2BF</Color>
+  <Color x:Key="Nitro.Syntax.Color.Function">#4CA9EE</Color>
+  <Color x:Key="Nitro.Syntax.Color.Variable">#E06C75</Color>
+  <Color x:Key="Nitro.Syntax.Color.Namespace">#E5C07B</Color>
+  <Color x:Key="Nitro.Syntax.Color.EscapeCharacter">#4AB5C1</Color>
+  <Color x:Key="Nitro.Syntax.Color.InlayHint.Foreground">#7AA6BE</Color>
+  <Color x:Key="Nitro.Syntax.Color.InlayHint.Background">#363C46</Color>
+
+  <Color x:Key="Nitro.Color.TextEditor.CurrentLine">#60000000</Color>
+  <Color x:Key="Nitro.Color.TextEditor.Selection">#30257AFD</Color>
+  <Color x:Key="Nitro.Color.TextEditor.LinkHighlight">#4CA9EE</Color>
+  <Color x:Key="Nitro.Color.TextEditor.SearchHighlight.Inactive">#33FFB343</Color>
+  <Color x:Key="Nitro.Color.TextEditor.SearchHighlight.Active">#66FFB343</Color>
+
+  <!-- Panel colors -->
+  <SolidColorBrush x:Key="Nitro.Brush.Panel.Background.TopMost" Color="{StaticResource Onyx.Color.Neutral_1}"/>
+  <SolidColorBrush x:Key="Nitro.Brush.Panel.Background.Top" Color="{StaticResource Onyx.Color.Neutral_2}"/>
+  <SolidColorBrush x:Key="Nitro.Brush.Panel.Background.Regular" Color="{StaticResource Onyx.Color.Neutral_3}"/>
+  <SolidColorBrush x:Key="Nitro.Brush.Panel.Background.Bottom" Color="{StaticResource Onyx.Color.Neutral_4}"/>
+  <SolidColorBrush x:Key="Nitro.Brush.Panel.Background.BottomMost" Color="{StaticResource Onyx.Color.Neutral_5}"/>
+  
+  <!-- Popup colors -->
+  <SolidColorBrush x:Key="Nitro.Brush.Popup.Background" Color="{StaticResource Onyx.Color.Neutral_3}"/>
+  <SolidColorBrush x:Key="Nitro.Brush.Popup.BorderBrush" Color="{StaticResource Onyx.Color.Neutral_5}"/>
+
+  <!-- Terminal control -->
+  <SolidColorBrush x:Key="Nitro.Brush.Terminal.Foreground" Color="{StaticResource Onyx.Color.Neutral_12}"/>
+  <SolidColorBrush x:Key="Nitro.Brush.Terminal.Background" Color="{StaticResource Onyx.Color.Neutral_1}"/>
+  <SolidColorBrush x:Key="Nitro.Brush.Terminal.Cursor" Color="{StaticResource Onyx.Color.Neutral_11}"/>
+  <SolidColorBrush x:Key="Nitro.Brush.Terminal.Color0" Color="{StaticResource Onyx.Color.Neutral_2}"/>
+  <SolidColorBrush x:Key="Nitro.Brush.Terminal.Color1" Color="{StaticResource Onyx.Color.Error_2}"/>
+  <SolidColorBrush x:Key="Nitro.Brush.Terminal.Color2" Color="{StaticResource Onyx.Color.Success_2}"/>
+  <SolidColorBrush x:Key="Nitro.Brush.Terminal.Color3" Color="{StaticResource Onyx.Color.Warning_2}"/>
+  <SolidColorBrush x:Key="Nitro.Brush.Terminal.Color4" Color="{StaticResource Onyx.Color.Accent_1}"/>
+  <SolidColorBrush x:Key="Nitro.Brush.Terminal.Color5" Color="{StaticResource Nitro.Syntax.Color.Keyword}"/>
+  <SolidColorBrush x:Key="Nitro.Brush.Terminal.Color6" Color="{StaticResource Nitro.Syntax.Color.Macro}"/>
+  <SolidColorBrush x:Key="Nitro.Brush.Terminal.Color7" Color="{StaticResource Onyx.Color.Neutral_11}"/>
+  <SolidColorBrush x:Key="Nitro.Brush.Terminal.Color8" Color="{StaticResource Onyx.Color.Neutral_8}"/>
+  <SolidColorBrush x:Key="Nitro.Brush.Terminal.Color9" Color="{StaticResource Onyx.Color.Error_1}"/>
+  <SolidColorBrush x:Key="Nitro.Brush.Terminal.Color10" Color="{StaticResource Onyx.Color.Success_1}"/>
+  <SolidColorBrush x:Key="Nitro.Brush.Terminal.Color11" Color="{StaticResource Onyx.Color.Warning_1}"/>
+  <SolidColorBrush x:Key="Nitro.Brush.Terminal.Color12" Color="{StaticResource Onyx.Color.Accent_2}"/>
+  <SolidColorBrush x:Key="Nitro.Brush.Terminal.Color13" Color="{StaticResource Nitro.Syntax.Color.Keyword}"/>
+  <SolidColorBrush x:Key="Nitro.Brush.Terminal.Color14" Color="{StaticResource Nitro.Syntax.Color.EscapeCharacter}"/>
+  <SolidColorBrush x:Key="Nitro.Brush.Terminal.Color15" Color="{StaticResource Onyx.Color.Neutral_12}"/>
+
+  <!-- Log messages -->
+  <SolidColorBrush x:Key="Nitro.Brush.LogMessage.Time" Color="{StaticResource Onyx.Color.Neutral_10}"/>
+  <SolidColorBrush x:Key="Nitro.Brush.LogMessage.Content" Color="{StaticResource Onyx.Color.Neutral_12}"/>
+  <SolidColorBrush x:Key="Nitro.Brush.LogMessage.Info" Color="{StaticResource Onyx.Color.Success_1}"/>
+  <SolidColorBrush x:Key="Nitro.Brush.LogMessage.Warning" Color="{StaticResource Onyx.Color.Warning_1}"/>
+  <SolidColorBrush x:Key="Nitro.Brush.LogMessage.Error" Color="{StaticResource Onyx.Color.Error_1}"/>
+
+  <!-- Text Editor control colors -->
+  <SolidColorBrush x:Key="Nitro.Brush.TextEditor.Foreground" Color="{StaticResource Nitro.Syntax.Color.Normal}"/>
+  <SolidColorBrush x:Key="Nitro.Brush.TextEditor.Background" Color="{StaticResource Onyx.Color.Neutral_3}"/>
+  <SolidColorBrush x:Key="Nitro.Brush.TextEditor.Caret" Color="{StaticResource Nitro.Syntax.Color.Normal}"/>
+  <SolidColorBrush x:Key="Nitro.Brush.TextEditor.ColumnRuler" Color="#606368"/>
+  <SolidColorBrush x:Key="Nitro.Brush.TextEditor.Whitespace" Color="#C84B575F"/>
+  <SolidColorBrush x:Key="Nitro.Brush.TextEditor.IndentLine" Color="#C84B575F"/>
+  <SolidColorBrush x:Key="Nitro.Brush.TextEditor.ActiveIndentLine" Color="#768090"/>
+  <SolidColorBrush x:Key="Nitro.Brush.TextEditor.Error" Color="#FF3842"/>
+  <SolidColorBrush x:Key="Nitro.Brush.TextEditor.Warning" Color="#FFC300"/>
+  <SolidColorBrush x:Key="Nitro.Brush.TextEditor.Message" Color="#0096FF"/>
+  <SolidColorBrush x:Key="Nitro.Brush.TextEditor.SearchBar" Color="{StaticResource Onyx.Color.Neutral_2}"/>
+  <SolidColorBrush x:Key="Nitro.Brush.TextEditor.StatusBar" Color="{StaticResource Onyx.Color.Neutral_2}"/>
+  <SolidColorBrush x:Key="Nitro.Brush.LineBar.Background" Color="{StaticResource Onyx.Color.Neutral_2}"/>
+  <SolidColorBrush x:Key="Nitro.Brush.LineBar.Foreground" Color="{StaticResource Onyx.Color.Neutral_10}"/>
+  <SolidColorBrush x:Key="Nitro.Brush.LineBar.CurrentLineBackground" Color="{StaticResource Nitro.Color.TextEditor.CurrentLine}"/>
+  <SolidColorBrush x:Key="Nitro.Brush.LineBar.CurrentLineForeground" Color="{StaticResource Onyx.Color.Neutral_12}"/>
+
+  <!-- Syntax highlighting -->
+  <SolidColorBrush x:Key="Graphite.Theme.CurrentLine.Background" Color="{StaticResource Nitro.Color.TextEditor.CurrentLine}"/>
+  <SolidColorBrush x:Key="Graphite.Theme.Selection.Background" Color="{StaticResource Nitro.Color.TextEditor.Selection}"/>
+  <SolidColorBrush x:Key="Graphite.Theme.Highlight.Foreground" Color="{StaticResource Nitro.Color.TextEditor.LinkHighlight}"/>
+  <SolidColorBrush x:Key="Graphite.Theme.SearchHighlight.Background" Color="{StaticResource Nitro.Color.TextEditor.SearchHighlight.Inactive}"/>
+  <SolidColorBrush x:Key="Graphite.Theme.SearchHighlight.Foreground" Color="{StaticResource Nitro.Color.TextEditor.SearchHighlight.Active}"/>
+  <SolidColorBrush x:Key="Graphite.Theme.MultilineComment.Foreground" Color="{StaticResource Nitro.Syntax.Color.Comment}"/>
+  <SolidColorBrush x:Key="Graphite.Theme.XMLTag.Foreground" Color="{StaticResource Nitro.Syntax.Color.Variable}"/>
+  <SolidColorBrush x:Key="Graphite.Theme.XMLNamespace.Foreground" Color="{StaticResource Nitro.Syntax.Color.Comment}"/>
+  <SolidColorBrush x:Key="Graphite.Theme.XMLPropertyValue.Foreground" Color="{StaticResource Nitro.Syntax.Color.String}"/>
+  <SolidColorBrush x:Key="Graphite.Theme.XMLProperty.Foreground" Color="{StaticResource Nitro.Syntax.Color.Macro}"/>
+  <SolidColorBrush x:Key="Graphite.Theme.Keyword.Foreground" Color="{StaticResource Nitro.Syntax.Color.Keyword}"/>
+  <SolidColorBrush x:Key="Graphite.Theme.MacroIdentifier.Foreground" Color="{StaticResource Nitro.Syntax.Color.Macro}"/>
+  <SolidColorBrush x:Key="Graphite.Theme.Operator.Foreground" Color="{StaticResource Nitro.Syntax.Color.Operator}"/>
+  <SolidColorBrush x:Key="Graphite.Theme.EscapeCharacter.Foreground" Color="{StaticResource Nitro.Syntax.Color.EscapeCharacter}"/>
+  <SolidColorBrush x:Key="Graphite.Theme.Identifier.Foreground" Color="{StaticResource Nitro.Syntax.Color.Identifier}"/>
+  <SolidColorBrush x:Key="Graphite.Theme.FunctionIdentifier.Foreground" Color="{StaticResource Nitro.Syntax.Color.Function}"/>
+  <SolidColorBrush x:Key="Graphite.Theme.ClassIdentifier.Foreground" Color="{StaticResource Nitro.Syntax.Color.String}"/>
+  <SolidColorBrush x:Key="Graphite.Theme.VariableIdentifier.Foreground" Color="{StaticResource Nitro.Syntax.Color.Variable}"/>
+  <SolidColorBrush x:Key="Graphite.Theme.LocalVariableIdentifier.Foreground" Color="{StaticResource Nitro.Syntax.Color.Variable}"/>
+  <SolidColorBrush x:Key="Graphite.Theme.GlobalVariableIdentifier.Foreground" Color="{StaticResource Nitro.Syntax.Color.Variable}"/>
+  <SolidColorBrush x:Key="Graphite.Theme.BuiltInVariableIdentifier.Foreground" Color="{StaticResource Nitro.Syntax.Color.Keyword}"/>
+  <SolidColorBrush x:Key="Graphite.Theme.TypeIdentifier.Foreground" Color="{StaticResource Nitro.Syntax.Color.Namespace}"/>
+  <SolidColorBrush x:Key="Graphite.Theme.NamespaceIdentifier.Foreground" Color="{StaticResource Nitro.Syntax.Color.Namespace}"/>
+  <SolidColorBrush x:Key="Graphite.Theme.Comment.Foreground" Color="{StaticResource Nitro.Syntax.Color.Comment}"/>
+  <SolidColorBrush x:Key="Graphite.Theme.DocumentationMarker.Foreground" Color="{StaticResource Nitro.Syntax.Color.Comment}"/>
+  <SolidColorBrush x:Key="Graphite.Theme.DocumentationContent.Foreground" Color="{StaticResource Nitro.Syntax.Color.Comment}"/>
+  <SolidColorBrush x:Key="Graphite.Theme.Number.Foreground" Color="{StaticResource Nitro.Syntax.Color.String}"/>
+  <SolidColorBrush x:Key="Graphite.Theme.String.Foreground" Color="{StaticResource Nitro.Syntax.Color.String}"/>
+  <SolidColorBrush x:Key="Graphite.Theme.Character.Foreground" Color="{StaticResource Nitro.Syntax.Color.String}"/>
+  <SolidColorBrush x:Key="Graphite.Theme.ImportedLibrary.Foreground" Color="{StaticResource Nitro.Syntax.Color.String}"/>
+  <SolidColorBrush x:Key="Graphite.Theme.InlayHint.Foreground" Color="{StaticResource Nitro.Syntax.Color.InlayHint.Foreground}"/>
+  <SolidColorBrush x:Key="Graphite.Theme.InlayHint.Background" Color="{StaticResource Nitro.Syntax.Color.InlayHint.Background}"/>
+  <SolidColorBrush x:Key="Graphite.Theme.Fold.Foreground" Color="{StaticResource Nitro.Syntax.Color.InlayHint.Foreground}"/>
+  <SolidColorBrush x:Key="Graphite.Theme.Fold.Background" Color="{StaticResource Nitro.Syntax.Color.InlayHint.Background}"/>
+
+  <!-- Let's say that this defines the brushes thickness, so let's define it here -->
+  <sys:Int32 x:Key="Graphite.Theme.XMLTag.FontWeight">950</sys:Int32>
+  <sys:Int32 x:Key="Graphite.Theme.XMLProperty.FontWeight">950</sys:Int32>
+</ResourceDictionary>

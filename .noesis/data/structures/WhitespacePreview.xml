@@ -1,0 +1,7 @@
+<Enum Name="WhitespacePreview">
+  <Item Name="None" Value="0"/>
+  <Item Name="Leading" Value="1"/>
+  <Item Name="Inner" Value="2"/>
+  <Item Name="Trailing" Value="3"/>
+  <Item Name="All" Value="4"/>
+</Enum>

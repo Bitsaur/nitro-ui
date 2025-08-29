@@ -1,0 +1,11 @@
+<Class Name="ViewModel">
+  <Property Name="Workspaces" Type="Collection" SubType="Nitro.WorkspaceViewModel" CollectionMinItemCount="1" CollectionMaxItemCount="1"/>
+  <Property Name="CurrentWorkspace" Type="Object" SubType="Nitro.WorkspaceViewModel"/>
+  <Property Name="Settings" Type="Object" SubType="Nitro.SettingsViewModel"/>
+  <Property Name="CommandPalette" Type="Object" SubType="Nitro.CommandPaletteViewModel"/>
+  <Property Name="IconThemeHasFolderIcons" Type="Boolean"/>
+  <Property Name="OpenItemCommand" Type="Command"/>
+  <Property Name="OpenFolderCommand" Type="Command"/>
+  <Property Name="CloseFolderCommand" Type="Command"/>
+  <Property Name="LogGroups" Type="Collection" SubType="Nitro.LogGroupViewModel" CollectionMinItemCount="0" CollectionMaxItemCount="10"/>
+</Class>

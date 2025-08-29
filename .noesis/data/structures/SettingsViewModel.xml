@@ -1,0 +1,4 @@
+<Class Name="SettingsViewModel">
+  <Property Name="TextEditor" Type="Object" SubType="Nitro.SettingsViewModel_TextEditor"/>
+  <Property Name="Application" Type="Object" SubType="Nitro.SettingsViewModel_Application"/>
+</Class>

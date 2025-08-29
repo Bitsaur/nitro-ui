@@ -1,0 +1,7 @@
+<Class Name="SettingsPageViewModel">
+  <Property Name="Title" Type="String" StringMinWordCount="0" StringMaxWordCount="10"/>
+  <Property Name="Pages" Type="Collection" SubType="Nitro.SettingsPageViewModel" CollectionMinItemCount="0" CollectionMaxItemCount="10"/>
+  <Property Name="ID" Type="String" StringMinWordCount="0" StringMaxWordCount="10"/>
+  <Property Name="Parent" Type="Object" SubType="Nitro.SettingsPageViewModel"/>
+  <Property Name="IsSelected" Type="Boolean"/>
+</Class>

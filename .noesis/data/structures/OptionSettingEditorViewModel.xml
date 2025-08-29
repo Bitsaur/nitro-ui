@@ -1,0 +1,4 @@
+<Class Name="OptionSettingEditorViewModel" Base="Nitro.ISettingEditorViewModel">
+  <Property Name="Value" Type="Object" SubType="Brush"/>
+  <Property Name="Options" Type="Collection" SubType="Brush" CollectionMinItemCount="0" CollectionMaxItemCount="10"/>
+</Class>

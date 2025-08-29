@@ -1,0 +1,4 @@
+<Class Name="SettingsDocumentViewModel" Base="Nitro.IDocumentViewModel">
+  <Property Name="Pages" Type="Collection" SubType="Nitro.SettingsPageViewModel" CollectionMinItemCount="0" CollectionMaxItemCount="10"/>
+  <Property Name="SaveCommand" Type="Command"/>
+</Class>

@@ -1,0 +1,12 @@
+<Project Version="0.0.161">
+  <Project.References>
+    <Reference Path="onyx-ui/Onyx.noesis"/>
+  </Project.References>
+  <Assembly>
+    Nitro
+  </Assembly>
+  <DefaultDataNamespace>
+    Nitro
+  </DefaultDataNamespace>
+  <StartupDocument>MainWindow.xaml</StartupDocument>
+</Project>

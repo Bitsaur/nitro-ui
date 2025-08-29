@@ -1,0 +1,4 @@
+<Class Name="LogGroupViewModel">
+  <Property Name="Messages" Type="Collection" SubType="Nitro.LogMessageViewModel" CollectionMinItemCount="0" CollectionMaxItemCount="10"/>
+  <Property Name="Name" Type="String" StringMinWordCount="0" StringMaxWordCount="10"/>
+</Class>

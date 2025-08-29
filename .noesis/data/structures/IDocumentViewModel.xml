@@ -1,0 +1,4 @@
+<Class Name="IDocumentViewModel">
+  <Property Name="Title" Type="String" StringMinWordCount="1" StringMaxWordCount="1"/>
+  <Property Name="HasUnsavedChanges" Type="Boolean"/>
+</Class>

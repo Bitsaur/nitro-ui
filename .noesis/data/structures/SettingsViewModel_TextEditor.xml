@@ -1,0 +1,9 @@
+<Class Name="SettingsViewModel_TextEditor">
+  <Property Name="FontSize" Type="Number" NumberMinValue="0" NumberMaxValue="100" NumberDecimalCount="0"/>
+  <Property Name="FontFamily" Type="String" StringMinWordCount="0" StringMaxWordCount="10"/>
+  <Property Name="WhitespacePreview" Type="Enum" SubType="Nitro.WhitespacePreview"/>
+  <Property Name="ShowIndentLines" Type="Boolean"/>
+  <Property Name="ColumnRuler" Type="Number" NumberMinValue="0" NumberMaxValue="100" NumberDecimalCount="0"/>
+  <Property Name="ShowInlayHints" Type="Boolean"/>
+  <Property Name="ShowDiagnosticUnderlines" Type="Boolean"/>
+</Class>

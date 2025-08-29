@@ -1,0 +1,5 @@
+<Class Name="SettingsViewModel_Application_Terminal">
+  <Property Name="Shell" Type="String" StringMinWordCount="0" StringMaxWordCount="10"/>
+  <Property Name="FontFamily" Type="String" StringMinWordCount="0" StringMaxWordCount="10"/>
+  <Property Name="FontSize" Type="Number" NumberMinValue="0" NumberMaxValue="100" NumberDecimalCount="0"/>
+</Class>

@@ -1,0 +1,6 @@
+<Class Name="ISettingEditorViewModel">
+  <Property Name="Title" Type="String" StringMinWordCount="0" StringMaxWordCount="10"/>
+  <Property Name="Description" Type="String" StringMinWordCount="0" StringMaxWordCount="10"/>
+  <Property Name="Group" Type="String" StringMinWordCount="0" StringMaxWordCount="10"/>
+  <Property Name="JsonPath" Type="String" StringMinWordCount="0" StringMaxWordCount="10"/>
+</Class>

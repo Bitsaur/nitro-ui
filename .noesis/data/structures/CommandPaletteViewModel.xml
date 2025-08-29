@@ -1,0 +1,11 @@
+<Class Name="CommandPaletteViewModel">
+  <Property Name="IsVisible" Type="Boolean"/>
+  <Property Name="Query" Type="String" StringMinWordCount="0" StringMaxWordCount="10"/>
+  <Property Name="Items" Type="Collection" SubType="Nitro.ProjectItemViewModel" CollectionMinItemCount="0" CollectionMaxItemCount="10"/>
+  <Property Name="SelectedItem" Type="Object" SubType="Nitro.ProjectItemViewModel"/>
+  <Property Name="SelectItemDownCommand" Type="Command"/>
+  <Property Name="SelectItemUpCommand" Type="Command"/>
+  <Property Name="IncrementItemCommand" Type="Command"/>
+  <Property Name="DecrementItemCommand" Type="Command"/>
+  <Property Name="AcceptItemCommand" Type="Command"/>
+</Class>

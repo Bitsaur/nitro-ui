@@ -1,0 +1,7 @@
+<Class Name="ProjectViewModel">
+  <Property Name="Name" Type="String" StringMinWordCount="0" StringMaxWordCount="10"/>
+  <Property Name="Root" Type="Object" SubType="Nitro.ProjectItemViewModel"/>
+  <Property Name="CreateEmptyFileCommand" Type="Command"/>
+  <Property Name="CreateDirectoryCommand" Type="Command"/>
+  <Property Name="DeleteItemCommand" Type="Command"/>
+</Class>

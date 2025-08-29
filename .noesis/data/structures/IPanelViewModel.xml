@@ -1,0 +1,4 @@
+<Class Name="IPanelViewModel">
+  <Property Name="Title" Type="String" StringMinWordCount="0" StringMaxWordCount="10"/>
+  <Property Name="Icon" Type="String" StringMinWordCount="0" StringMaxWordCount="10"/>
+</Class>

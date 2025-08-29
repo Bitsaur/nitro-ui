@@ -1,0 +1,5 @@
+<Class Name="LogMessageViewModel">
+  <Property Name="Time" Type="String" StringMinWordCount="0" StringMaxWordCount="10"/>
+  <Property Name="Content" Type="String" StringMinWordCount="0" StringMaxWordCount="10"/>
+  <Property Name="Level" Type="Number" NumberMinValue="0" NumberMaxValue="100" NumberDecimalCount="0"/>
+</Class>

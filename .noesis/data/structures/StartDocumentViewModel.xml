@@ -1,0 +1,4 @@
+<Class Name="StartDocumentViewModel" Base="Nitro.IDocumentViewModel">
+  <Property Name="Recents" Type="Collection" SubType="Nitro.ProjectItemViewModel" CollectionMinItemCount="6" CollectionMaxItemCount="6"/>
+  <Property Name="Bookmarks" Type="Collection" SubType="Nitro.ProjectItemViewModel" CollectionMinItemCount="0" CollectionMaxItemCount="10"/>
+</Class>

@@ -1,0 +1,10 @@
+<Class Name="ProjectItemViewModel">
+  <Property Name="Name" Type="String" StringMinWordCount="1" StringMaxWordCount="1"/>
+  <Property Name="Path" Type="String" StringMinWordCount="8" StringMaxWordCount="32"/>
+  <Property Name="Items" Type="Collection" SubType="Nitro.ProjectItemViewModel" CollectionMinItemCount="0" CollectionMaxItemCount="3"/>
+  <Property Name="IsDirectory" Type="Boolean"/>
+  <Property Name="Document" Type="Object" SubType="Nitro.IDocumentViewModel"/>
+  <Property Name="Parent" Type="Object" SubType="Nitro.ProjectItemViewModel"/>
+  <Property Name="Language" Type="String" StringMinWordCount="0" StringMaxWordCount="10"/>
+  <Property Name="RefreshIconTrigger" Type="Boolean"/>
+</Class>

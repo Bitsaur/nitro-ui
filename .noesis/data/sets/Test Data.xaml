@@ -1,0 +1,223 @@
+<vdctx:ViewModel xmlns:vdctx="clr-namespace:Nitro" IconThemeHasFolderIcons="False">
+  <vdctx:ViewModel.CloseFolderCommand>
+    <MessageCommand Message="Command Executed" IsEnabled="True"/>
+  </vdctx:ViewModel.CloseFolderCommand>
+  <vdctx:ViewModel.OpenFolderCommand>
+    <MessageCommand Message="Command Executed" IsEnabled="True"/>
+  </vdctx:ViewModel.OpenFolderCommand>
+  <vdctx:ViewModel.OpenItemCommand>
+    <MessageCommand Message="Command Executed" IsEnabled="True"/>
+  </vdctx:ViewModel.OpenItemCommand>
+  <vdctx:ViewModel.CurrentWorkspace>
+    <vdctx:WorkspaceViewModel>
+      <vdctx:WorkspaceViewModel.BottomPanel>
+        <vdctx:LogPanelViewModel Title="Log" Icon="&amp;#xE9D9;"/>
+        <vdctx:TerminalPanelViewModel Icon="&amp;#xE756;" Title="Terminal"/>
+        <vdctx:VariablesPanelViewModel Title="Variables" Icon="&amp;#xEBE8;"/>
+      </vdctx:WorkspaceViewModel.BottomPanel>
+      <vdctx:WorkspaceViewModel.CloseDocumentCommand>
+        <MessageCommand Message="Command Executed" IsEnabled="True"/>
+      </vdctx:WorkspaceViewModel.CloseDocumentCommand>
+      <vdctx:WorkspaceViewModel.TogglePanelCommand>
+        <MessageCommand Message="Command Executed" IsEnabled="True"/>
+      </vdctx:WorkspaceViewModel.TogglePanelCommand>
+      <vdctx:WorkspaceViewModel.SelectedDocument>
+        <vdctx:StartDocumentViewModel Title="Welcome" HasUnsavedChanges="False">
+          <vdctx:StartDocumentViewModel.Recents>
+            <vdctx:ProjectItemViewModel Name="main.cpp" Path="D:/Work/Noesis" IsDirectory="False" RefreshIconTrigger="False"/>
+            <vdctx:ProjectItemViewModel Name="nitro" Path="D:/Onyx/nitro" IsDirectory="True" RefreshIconTrigger="False"/>
+            <vdctx:ProjectItemViewModel Name="lsp" Path="D:/Onyx/graphite/Libs/lsp" IsDirectory="True" RefreshIconTrigger="False"/>
+          </vdctx:StartDocumentViewModel.Recents>
+        </vdctx:StartDocumentViewModel>
+      </vdctx:WorkspaceViewModel.SelectedDocument>
+      <vdctx:WorkspaceViewModel.OpenFileCommand>
+        <MessageCommand Message="Command Executed" IsEnabled="True"/>
+      </vdctx:WorkspaceViewModel.OpenFileCommand>
+      <vdctx:WorkspaceViewModel.NewEmptyFileCommand>
+        <MessageCommand Message="Command Executed" IsEnabled="True"/>
+      </vdctx:WorkspaceViewModel.NewEmptyFileCommand>
+      <vdctx:WorkspaceViewModel.OpenSettingsCommand>
+        <MessageCommand Message="Command Executed" IsEnabled="True"/>
+      </vdctx:WorkspaceViewModel.OpenSettingsCommand>
+      <vdctx:WorkspaceViewModel.OpenProjectFileCommand>
+        <MessageCommand Message="Command Executed" IsEnabled="True"/>
+      </vdctx:WorkspaceViewModel.OpenProjectFileCommand>
+      <vdctx:WorkspaceViewModel.Project>
+        <vdctx:ProjectViewModel Name="NITRO">
+          <vdctx:ProjectViewModel.DeleteItemCommand>
+            <MessageCommand Message="Command Executed" IsEnabled="True"/>
+          </vdctx:ProjectViewModel.DeleteItemCommand>
+          <vdctx:ProjectViewModel.CreateDirectoryCommand>
+            <MessageCommand Message="Command Executed" IsEnabled="True"/>
+          </vdctx:ProjectViewModel.CreateDirectoryCommand>
+          <vdctx:ProjectViewModel.CreateEmptyFileCommand>
+            <MessageCommand Message="Command Executed" IsEnabled="True"/>
+          </vdctx:ProjectViewModel.CreateEmptyFileCommand>
+          <vdctx:ProjectViewModel.Root>
+            <vdctx:ProjectItemViewModel Name="nitro" Path="nitro" IsDirectory="True" RefreshIconTrigger="False">
+              <vdctx:ProjectItemViewModel.Items>
+                <vdctx:ProjectItemViewModel Name="UI" Path="UI" IsDirectory="True" RefreshIconTrigger="False">
+                  <vdctx:ProjectItemViewModel.Items>
+                    <vdctx:ProjectItemViewModel Name="Resources" Path="UI/Resources" IsDirectory="True" RefreshIconTrigger="False">
+                      <vdctx:ProjectItemViewModel.Items>
+                        <vdctx:ProjectItemViewModel Name="Nitro.Styles.xaml" Path="UI/Resources/Nitro.Styles.xaml" IsDirectory="False" RefreshIconTrigger="False"/>
+                      </vdctx:ProjectItemViewModel.Items>
+                    </vdctx:ProjectItemViewModel>
+                    <vdctx:ProjectItemViewModel Name="GlobalResources.xaml" Path="UI/GlobalResources.xaml" IsDirectory="False" RefreshIconTrigger="False"/>
+                    <vdctx:ProjectItemViewModel Name="MainPage.xaml" Path="UI/MainPage.xaml" IsDirectory="False" RefreshIconTrigger="False"/>
+                    <vdctx:ProjectItemViewModel Name="Nitro.noesis" Path="UI/Nitro.noesis" IsDirectory="False" RefreshIconTrigger="False"/>
+                  </vdctx:ProjectItemViewModel.Items>
+                </vdctx:ProjectItemViewModel>
+                <vdctx:ProjectItemViewModel Name="Graphite" Path="Graphite" IsDirectory="True" RefreshIconTrigger="False">
+                  <vdctx:ProjectItemViewModel.Items>
+                    <vdctx:ProjectItemViewModel Name="Theme" Path="Graphite/Theme" IsDirectory="True" RefreshIconTrigger="False">
+                      <vdctx:ProjectItemViewModel.Items>
+                        <vdctx:ProjectItemViewModel Name="Onyx.noesis" Path="Graphite/Theme/Onyx.noesis" IsDirectory="False" RefreshIconTrigger="False"/>
+                      </vdctx:ProjectItemViewModel.Items>
+                    </vdctx:ProjectItemViewModel>
+                  </vdctx:ProjectItemViewModel.Items>
+                </vdctx:ProjectItemViewModel>
+                <vdctx:ProjectItemViewModel Name="CMakeLists.txt" Path="CMakeLists.txt" IsDirectory="False" RefreshIconTrigger="False"/>
+                <vdctx:ProjectItemViewModel Name="Main.cpp" Path="Main.cpp" IsDirectory="False" RefreshIconTrigger="False"/>
+              </vdctx:ProjectItemViewModel.Items>
+            </vdctx:ProjectItemViewModel>
+          </vdctx:ProjectViewModel.Root>
+        </vdctx:ProjectViewModel>
+      </vdctx:WorkspaceViewModel.Project>
+      <vdctx:WorkspaceViewModel.OpenDocuments>
+        <vdctx:StartDocumentViewModel Title="Welcome" HasUnsavedChanges="False">
+          <vdctx:StartDocumentViewModel.Recents>
+            <vdctx:ProjectItemViewModel Name="main.cpp" Path="D:/Work/Noesis" IsDirectory="False" RefreshIconTrigger="False"/>
+            <vdctx:ProjectItemViewModel Name="nitro" Path="D:/Onyx/nitro" IsDirectory="True" RefreshIconTrigger="False"/>
+            <vdctx:ProjectItemViewModel Name="lsp" Path="D:/Onyx/graphite/Libs/lsp" IsDirectory="True" RefreshIconTrigger="False"/>
+          </vdctx:StartDocumentViewModel.Recents>
+        </vdctx:StartDocumentViewModel>
+        <vdctx:SettingsDocumentViewModel Title="Settings" HasUnsavedChanges="False">
+          <vdctx:SettingsDocumentViewModel.SaveCommand>
+            <MessageCommand Message="Command Executed" IsEnabled="True"/>
+          </vdctx:SettingsDocumentViewModel.SaveCommand>
+          <vdctx:SettingsDocumentViewModel.Pages>
+            <vdctx:SettingsPageViewModel Title="Text Editor" IsSelected="False">
+              <vdctx:SettingsPageViewModel.Pages>
+                <vdctx:SettingsPageViewModel Title="Formatting" IsSelected="False"/>
+                <vdctx:SettingsPageViewModel Title="Caret" IsSelected="False"/>
+              </vdctx:SettingsPageViewModel.Pages>
+            </vdctx:SettingsPageViewModel>
+            <vdctx:SettingsPageViewModel Title="Application" IsSelected="False">
+              <vdctx:SettingsPageViewModel.Pages>
+                <vdctx:SettingsPageViewModel Title="Terminal" IsSelected="False"/>
+              </vdctx:SettingsPageViewModel.Pages>
+            </vdctx:SettingsPageViewModel>
+          </vdctx:SettingsDocumentViewModel.Pages>
+        </vdctx:SettingsDocumentViewModel>
+        <vdctx:TextDocumentViewModel RefreshIconTrigger="False" Title="main.cpp" HasUnsavedChanges="False">
+          <vdctx:TextDocumentViewModel.SaveCommand>
+            <MessageCommand Message="Command Executed" IsEnabled="True"/>
+          </vdctx:TextDocumentViewModel.SaveCommand>
+        </vdctx:TextDocumentViewModel>
+      </vdctx:WorkspaceViewModel.OpenDocuments>
+      <vdctx:WorkspaceViewModel.LeftPanel>
+        <vdctx:WorkspacePanelViewModel Title="Workspace" Icon=""/>
+        <vdctx:SearchPanelViewModel Title="Search" Icon=""/>
+        <vdctx:MarketplacePanelViewModel Title="Marketplace" Icon=""/>
+        <vdctx:DebuggerPanelViewModel Title="Debugger" Icon=""/>
+      </vdctx:WorkspaceViewModel.LeftPanel>
+    </vdctx:WorkspaceViewModel>
+  </vdctx:ViewModel.CurrentWorkspace>
+  <vdctx:ViewModel.Workspaces>
+    <vdctx:WorkspaceViewModel>
+      <vdctx:WorkspaceViewModel.CloseDocumentCommand>
+        <MessageCommand Message="Command Executed" IsEnabled="True"/>
+      </vdctx:WorkspaceViewModel.CloseDocumentCommand>
+      <vdctx:WorkspaceViewModel.TogglePanelCommand>
+        <MessageCommand Message="Command Executed" IsEnabled="True"/>
+      </vdctx:WorkspaceViewModel.TogglePanelCommand>
+      <vdctx:WorkspaceViewModel.OpenFileCommand>
+        <MessageCommand Message="Command Executed" IsEnabled="True"/>
+      </vdctx:WorkspaceViewModel.OpenFileCommand>
+      <vdctx:WorkspaceViewModel.NewEmptyFileCommand>
+        <MessageCommand Message="Command Executed" IsEnabled="True"/>
+      </vdctx:WorkspaceViewModel.NewEmptyFileCommand>
+      <vdctx:WorkspaceViewModel.OpenSettingsCommand>
+        <MessageCommand Message="Command Executed" IsEnabled="True"/>
+      </vdctx:WorkspaceViewModel.OpenSettingsCommand>
+      <vdctx:WorkspaceViewModel.OpenProjectFileCommand>
+        <MessageCommand Message="Command Executed" IsEnabled="True"/>
+      </vdctx:WorkspaceViewModel.OpenProjectFileCommand>
+      <vdctx:WorkspaceViewModel.Project>
+        <vdctx:ProjectViewModel Name="NITRO">
+          <vdctx:ProjectViewModel.DeleteItemCommand>
+            <MessageCommand Message="Command Executed" IsEnabled="True"/>
+          </vdctx:ProjectViewModel.DeleteItemCommand>
+          <vdctx:ProjectViewModel.CreateDirectoryCommand>
+            <MessageCommand Message="Command Executed" IsEnabled="True"/>
+          </vdctx:ProjectViewModel.CreateDirectoryCommand>
+          <vdctx:ProjectViewModel.CreateEmptyFileCommand>
+            <MessageCommand Message="Command Executed" IsEnabled="True"/>
+          </vdctx:ProjectViewModel.CreateEmptyFileCommand>
+          <vdctx:ProjectViewModel.Root>
+            <vdctx:ProjectItemViewModel Name="nitro" Path="D:/Onyx/nitro" IsDirectory="True" RefreshIconTrigger="False">
+              <vdctx:ProjectItemViewModel.Items>
+                <vdctx:ProjectItemViewModel Name="UI" Path="UI" IsDirectory="True" RefreshIconTrigger="False">
+                  <vdctx:ProjectItemViewModel.Items>
+                    <vdctx:ProjectItemViewModel Name="Resources" Path="UI/Resources" IsDirectory="True" RefreshIconTrigger="False">
+                      <vdctx:ProjectItemViewModel.Items>
+                        <vdctx:ProjectItemViewModel Name="Nitro.Styles.xaml" Path="UI/Resources/Nitro.Styles.xaml" IsDirectory="False" RefreshIconTrigger="False"/>
+                      </vdctx:ProjectItemViewModel.Items>
+                    </vdctx:ProjectItemViewModel>
+                    <vdctx:ProjectItemViewModel Name="GlobalResources.xaml" Path="UI/GlobalResources.xaml" IsDirectory="False" RefreshIconTrigger="False"/>
+                    <vdctx:ProjectItemViewModel Name="MainPage.xaml" Path="UI/MainPage.xaml" IsDirectory="False" RefreshIconTrigger="False"/>
+                    <vdctx:ProjectItemViewModel Name="Nitro.noesis" Path="UI/Nitro.noesis" IsDirectory="False" RefreshIconTrigger="False"/>
+                  </vdctx:ProjectItemViewModel.Items>
+                </vdctx:ProjectItemViewModel>
+                <vdctx:ProjectItemViewModel Name="Graphite" Path="Graphite" IsDirectory="True" RefreshIconTrigger="False">
+                  <vdctx:ProjectItemViewModel.Items>
+                    <vdctx:ProjectItemViewModel Name="Theme" Path="Graphite/Theme" IsDirectory="True" RefreshIconTrigger="False">
+                      <vdctx:ProjectItemViewModel.Items>
+                        <vdctx:ProjectItemViewModel Name="Onyx.noesis" Path="Graphite/Theme/Onyx.noesis" IsDirectory="False" RefreshIconTrigger="False"/>
+                      </vdctx:ProjectItemViewModel.Items>
+                    </vdctx:ProjectItemViewModel>
+                  </vdctx:ProjectItemViewModel.Items>
+                </vdctx:ProjectItemViewModel>
+                <vdctx:ProjectItemViewModel Name="CMakeLists.txt" Path="CMakeLists.txt" IsDirectory="False" RefreshIconTrigger="False"/>
+                <vdctx:ProjectItemViewModel Name="Main.cpp" Path="Main.cpp" IsDirectory="False" RefreshIconTrigger="False"/>
+              </vdctx:ProjectItemViewModel.Items>
+            </vdctx:ProjectItemViewModel>
+          </vdctx:ProjectViewModel.Root>
+        </vdctx:ProjectViewModel>
+      </vdctx:WorkspaceViewModel.Project>
+      <vdctx:WorkspaceViewModel.OpenDocuments>
+        <vdctx:StartDocumentViewModel Title="Welcome" HasUnsavedChanges="False">
+          <vdctx:StartDocumentViewModel.Recents>
+            <vdctx:ProjectItemViewModel Name="main.cpp" Path="D:/Work/Noesis" IsDirectory="False" RefreshIconTrigger="False"/>
+            <vdctx:ProjectItemViewModel Name="nitro" Path="D:/Onyx/nitro" IsDirectory="True" RefreshIconTrigger="False"/>
+            <vdctx:ProjectItemViewModel Name="lsp" Path="D:/Onyx/graphite/Libs/lsp" IsDirectory="True" RefreshIconTrigger="False"/>
+          </vdctx:StartDocumentViewModel.Recents>
+        </vdctx:StartDocumentViewModel>
+        <vdctx:SettingsDocumentViewModel Title="Settings" HasUnsavedChanges="False">
+          <vdctx:SettingsDocumentViewModel.SaveCommand>
+            <MessageCommand Message="Command Executed" IsEnabled="True"/>
+          </vdctx:SettingsDocumentViewModel.SaveCommand>
+          <vdctx:SettingsDocumentViewModel.Pages>
+            <vdctx:SettingsPageViewModel Title="Text Editor" IsSelected="False">
+              <vdctx:SettingsPageViewModel.Pages>
+                <vdctx:SettingsPageViewModel Title="Formatting" IsSelected="False"/>
+                <vdctx:SettingsPageViewModel Title="Caret" IsSelected="False"/>
+              </vdctx:SettingsPageViewModel.Pages>
+            </vdctx:SettingsPageViewModel>
+            <vdctx:SettingsPageViewModel Title="Application" IsSelected="False">
+              <vdctx:SettingsPageViewModel.Pages>
+                <vdctx:SettingsPageViewModel Title="Terminal" IsSelected="False"/>
+              </vdctx:SettingsPageViewModel.Pages>
+            </vdctx:SettingsPageViewModel>
+          </vdctx:SettingsDocumentViewModel.Pages>
+        </vdctx:SettingsDocumentViewModel>
+        <vdctx:TextDocumentViewModel RefreshIconTrigger="False" Title="main.cpp" HasUnsavedChanges="False">
+          <vdctx:TextDocumentViewModel.SaveCommand>
+            <MessageCommand Message="Command Executed" IsEnabled="True"/>
+          </vdctx:TextDocumentViewModel.SaveCommand>
+        </vdctx:TextDocumentViewModel>
+      </vdctx:WorkspaceViewModel.OpenDocuments>
+    </vdctx:WorkspaceViewModel>
+  </vdctx:ViewModel.Workspaces>
+</vdctx:ViewModel>

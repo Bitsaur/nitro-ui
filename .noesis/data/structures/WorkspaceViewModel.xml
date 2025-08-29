@@ -1,0 +1,13 @@
+<Class Name="WorkspaceViewModel">
+  <Property Name="Project" Type="Object" SubType="Nitro.ProjectViewModel"/>
+  <Property Name="OpenDocuments" Type="Collection" SubType="Nitro.IDocumentViewModel" CollectionMinItemCount="0" CollectionMaxItemCount="10"/>
+  <Property Name="SelectedDocument" Type="Object" SubType="Nitro.IDocumentViewModel"/>
+  <Property Name="NewEmptyFileCommand" Type="Command"/>
+  <Property Name="OpenFileCommand" Type="Command"/>
+  <Property Name="OpenSettingsCommand" Type="Command"/>
+  <Property Name="OpenProjectFileCommand" Type="Command"/>
+  <Property Name="CloseDocumentCommand" Type="Command"/>
+  <Property Name="TogglePanelCommand" Type="Command"/>
+  <Property Name="LeftPanel" Type="Collection" SubType="Nitro.IPanelViewModel" CollectionMinItemCount="0" CollectionMaxItemCount="10"/>
+  <Property Name="BottomPanel" Type="Collection" SubType="Nitro.IPanelViewModel" CollectionMinItemCount="0" CollectionMaxItemCount="10"/>
+</Class>

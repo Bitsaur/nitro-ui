@@ -1,0 +1,9 @@
+<Class Name="TextDocumentViewModel" Base="Nitro.IDocumentViewModel">
+  <Property Name="TextBuffer" Type="String" StringMinWordCount="0" StringMaxWordCount="10"/>
+  <Property Name="SyntaxProcessor" Type="String" StringMinWordCount="0" StringMaxWordCount="10"/>
+  <Property Name="LanguageProcessor" Type="String" StringMinWordCount="0" StringMaxWordCount="10"/>
+  <Property Name="Uri" Type="String" StringMinWordCount="0" StringMaxWordCount="10"/>
+  <Property Name="Language" Type="String" StringMinWordCount="0" StringMaxWordCount="10"/>
+  <Property Name="SaveCommand" Type="Command"/>
+  <Property Name="RefreshIconTrigger" Type="Boolean"/>
+</Class>
